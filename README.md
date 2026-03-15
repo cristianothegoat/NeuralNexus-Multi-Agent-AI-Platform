@@ -395,6 +395,27 @@ RUN npm run build
 CMD ["npm", "start"]
 ```
 
+## 📸 Screenshots
+
+### 🔹 Multi-Agent Execution Pipeline
+Shows how NeuralNexus routes the query through different agents in the system.
+
+![Agents Execution](screenshots/agents_execution.png)
+
+---
+
+### 🔹 NeuralNexus Web Interface
+The main UI where users submit queries and view agent responses.
+
+![Main UI](screenshots/main-ui.png)
+
+---
+
+### 🔹 Prompt Response from Agents
+Example of a response generated after the multi-agent pipeline processes the query.
+
+![Prompt Response](screenshots/prompt-response.png)
+
 ## Performance
 
 - **Query Processing**: 2-5 seconds (simple), 10-30 seconds (complex)
